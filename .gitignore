@@ -1,0 +1,12 @@
+# Python stuff
+__pycache__/
+.venv
+
+# Environmental files
+.env
+
+# Agent shit
+ca-certificate.pem
+
+# Visual Studio Code stuff
+*.vscode/

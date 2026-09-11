@@ -1,0 +1,5 @@
+agent-framework
+agent-framework-foundry
+agent-framework-foundry-hosting>=1.0.0b260813
+opentelemetry-sdk
+azure-ai-projects==2.3.0

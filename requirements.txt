@@ -1,0 +1,7 @@
+# Required for all
+python-dotenv
+azure-identity
+
+# Required for for Hosted Agent Setup Jupyter Notebook
+colorlog
+azure-ai-projects==2.3.0
